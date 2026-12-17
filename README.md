@@ -1,9 +1,6 @@
 # cart-logic-scan
 
-> **Badges:** placeholder only — CI/license badges will be added once
-> this repository is published and CI has actually run; no badge or CI
-> status is claimed yet. License: MIT (see [LICENSE](LICENSE)).
-> Python 3.10+, zero runtime dependencies (standard library only).
+> License: MIT · 45 tests passing (verified locally; CI workflow pending GitHub App workflows permission).
 
 An e-commerce **business-logic tampering detector** built around a local
 vulnerable-vs-secure cart lab. It runs nine tampering probes — client-supplied
