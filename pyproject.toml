@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cart-logic-scan"
+version = "0.1.0"
+description = "E-commerce business-logic tampering detector: vulnerable-vs-secure cart lab with price/quantity/coupon/variant/currency probes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Lavish Gangwar" }]
+keywords = ["security", "e-commerce", "business-logic", "price-manipulation", "bug-bounty"]
+dependencies = []
+
+[project.scripts]
+cart-logic-scan = "cart_logic_scan.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cart_logic_scan*"]
