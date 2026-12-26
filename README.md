@@ -54,21 +54,23 @@ one, and the test suite proves both directions.
   succeeds against the vulnerable cart and is blocked by the secure cart,
   in-process and over HTTP.
 
-## Setup
+## Install
 
-Requires Python 3.10+. There is nothing to install for local use:
+Requires Python 3.10+. Install from PyPI:
 
 ```bash
-git clone <this-repo>
-cd cart-logic-scan
-python -m cart_logic_scan scan          # scan both local carts
+pip install cart-logic-scan
+cart-logic-scan scan --target secure
 ```
 
-Or install the console script:
+Or run it from source — there is nothing to install for local use:
 
 ```bash
+git clone https://github.com/MrVempiree/cart-logic-scan.git
+cd cart-logic-scan
+python -m cart_logic_scan scan          # scan both local carts
+# or install the console script from the checkout:
 pip install .
-cart-logic-scan scan --target secure
 ```
 
 ## Usage
